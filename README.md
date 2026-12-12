@@ -1,7 +1,8 @@
 # Sekalian
 
-[![make.fun](https://img.shields.io/badge/make.fun-u--jackxyz72--your--wallet--the--day--after--payday--one--37b70c22-blue)](https://make.fun/c/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22)
-[![repo](https://img.shields.io/badge/github-febry10%2Fsekalian--wallet-black)](https://github.com/febry10/sekalian-wallet)
+[![make.fun · u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22](https://make.fun/badge/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22.svg)](https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22)
+[![rank](https://make.fun/badge/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22/febry10/sekalian-wallet/rank.svg)](https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22)
+[![reward](https://make.fun/badge/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22/febry10/sekalian-wallet/reward.svg)](https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22)
 
 Entry for the make.fun bounty **"Your Wallet the Day After Payday: One
 Honest Line"** (`u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22`).
